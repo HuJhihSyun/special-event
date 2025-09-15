@@ -1,7 +1,10 @@
 # Setup
-* Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
 * Make sure to install dependencies: `pnpm install`
 * Development Server: Start the development server on `http://localhost:3000` with `pnpm dev`
 * Build the application for production with `pnpm build`
 * Locally preview production build with `pnpm preview`
-* Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+# plugins
+* Tailwind CSS with Nuxt `pnpm install tailwindcss @tailwindcss/vite`
+* sass-embedded `pnpm add -D sass-embedded`
+* Nuxt Svgo Loader `npx nuxi@latest module add nuxt-svgo-loader`

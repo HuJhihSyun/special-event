@@ -15,5 +15,12 @@ export default defineNuxtConfig({
     }
   },
 
+  runtimeConfig: {
+    public: {
+      title: '',
+      description: ''
+    }
+  },
+
   modules: ['nuxt-svgo-loader', '@vueuse/nuxt']
 })
